@@ -1,0 +1,39 @@
+# Project Description:
+For our senior project, my team and I decided to build a Harry Potter-themed bookcase, made specifically to house the seven Harry Potter books in the series. The bookcase had a animatronic sorting hat on top of it that opened and closed its mouth whenever you took a book out of the case. It also had a mechanical door that could be opened with the wave of a wand to reveal the books.
+
+# Project Breakdown:
+The bookcase had 5 major parts: the **hat**, the **door**, the **wand**, the **shell**, and the **bookcase** itself.
+
+> ### Animatronic Sorting Hat:
+The animatronic sorting hat was built using 3D-printed parts that I designed myself using Creo Parametric. I originally designed the hat to move in three parts: the tip of the hat would wiggle back and forth, the eyes of the hat would be able to open and close, and the mouth would also be able to open and close. Unfortunately, with time constraints we decided to only attach motors to the mouth. Each section of the hat is held together using hinges, so that they would be able to move in a controlled path. I like to call this the hat's "skeleton" because that's essentially what it is.
+
+The mechanics of the hat are inspired by [this website.](https://create.arduino.cc/projecthub/jegatheesan/full-animatronic-sorting-hat-with-custom-software-22-433c8f) I basically used the same concept, except I designed and printed the attachments to the motors.
+
+I used [these motors](https://www.towerpro.com.tw/product/mg996r/) in order to open and close the mouth. In retrospect, I realize that these motors have excessive torque to just be able to lift the plastic pieces of the hat skeleton, but at that time I didn't know how to read torque values for servo motors, and they were pretty cheap on Amazon.
+
+I used an [Arduino Nano](https://www.arduino.cc/en/pmwiki.php?n=Main/ArduinoBoardNano) to process logic, and my original plan was to connect the servo motors directly to the Nano in order to control them, but after experimenting and causing my Nano to constantly short out, I realized that I needed a separate power source, so I bought a [Servo Motor Controller](adafruit.com/product/815) to control the motors instead. For power, I bought an AC/DC adapter that converted the voltage to 6 volts, and soldered it to the power pins on the servo controller.
+
+> ### Mechanical Door:
+The mechanical door consists of four planks of wood attached to a chain and sprocket system, similar to how a garage door works, except the chain drives are on either side of the door instead of the middle. My teammate designed the track for the chain, so that the chain would stay in one place. 
+
+The chain is driven by two [Continuous Rotation Servo Motors](https://www.amazon.com/American-Robotic-Supply-Continuous-Rotation/dp/B01MSAIL3D/ref=sr_1_3?crid=1FO3TKYX01FN8&dchild=1&keywords=continuous+rotation+servo&qid=1591033495&sprefix=continuous+rotai%2Caps%2C511&sr=8-3), one for each chain drive.
+
+We had originally used K'nex roller coaster chain in order to pull open the doors, and I designed special sprocket attachments for the servos, but they proved to be troublesome because the chain was attached vertically, which was in the same direction as the tension force that was caused by the strain of the chain drive. This means that the chains were easy to break or become unlinked, and it made it harder to drive the door. As a solution, I bought [Vex Robotics Chain](https://www.vexrobotics.com/hs-sprockets-and-chain.html) instead, which proved to be an improvement since each chain link attaches horizontally instead of vertically. I also took the STL files provided by Vex for their sprockets and modified them to so that they could attach to the servo motors.
+
+> ### Infrared Wand:
+The wand that triggered the mechanical door was built using 3D printed parts and an [Infrared Receiver and Emitter](https://www.adafruit.com/product/2167). The infrared receiver was attached to the bookcase in a certain area, and the wand had an infrared emitter in the top of it so that it could trigger the door. Much like how a remote control works, you just had to point your wand towards the receiver, and upon detection of the infrared light, the door would open and close. We later figured out that you could also trigger the door using any standard TV remote, since they used IR to communicate to the TV.
+
+My original design for the wand was very bulky, because it used the IR emitter that came with the receiver, which was encased in a rectangular plastic casing for some reason, probably to hide the solder joints. I soldered the emitter to a coin cell battery pack that output 6 volts, and I threaded the handle and the shaft of the wand so that you could change the batteries and switch the battery pack on and off. However, it was a hassle to have to unscrew the handle in order to turn the wand off, and that wand ended up looking like a pipe rather than a wand, so I decided to redesign it.
+
+Instead of using the bulky IR emitter, I decided to use an IR led, which allowed for a thinner wand since all I needed to hide was the wiring. I also soldered an SPDT switch to the circuit (I would've used an SPST switch, but I didn't have one at the time) so that you could turn the LED on or off without having to mess with the wand.
+
+> ### Bookcase:
+The bookcase was built using wood and staples. We measured each book (hardcover of course) and designed each slot to hold a specific book from the series, plus a little extra room so that people could actually take out the books. We also added holes in the back of each slot so that we could slide the sensors and wiring through.
+
+In order to detect whether or not a book was pulled out of the bookcase, I used these [Force Sensitive Resistors](https://www.adafruit.com/product/166). The amount of resistance provided by these resistors depended on the amount of force applied to them, which allowed for pretty precise measurements for book detection.
+
+> ### Shell:
+The shell acted as a housing for the wiring and mechanics of the door. I call it the shell because it's basically just a box that the bookcase hides in. We added a hinged top so that the wiring could be accessed in case maintenance was required.
+
+# Circuit Diagram:
+The entire circuit for this project can be found [here](https://crcit.net/c/ca1c084406bb45ae80f02c56f3e39d7d). I used an Arduino Nano for logic, a Servo Motor Controller to provide power to the motors, and a [Multiplexer Breakout](https://www.sparkfun.com/products/13906) to be able to connect and read all of the Force-Sensitive Resistors.
