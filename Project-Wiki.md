@@ -19,7 +19,11 @@ In order to make the hat look authentic to the one in the movie, we made a "skin
 
 ![](https://lh3.googleusercontent.com/pjfTCY2STSEhgIvNFCu0p62ygn-kDtxQA5m_Q_QLe_xwP4WbAFDe96nGKvuq1V4KG6fpV7ckYJIuXbh7DX-qesyv-B5-4hVtxmANwpddmAjpz_PAYWWEOdXrF6zaTPGa09l7ymgVyg=w2400)
 
-![](https://lh3.googleusercontent.com/_RoMNIKHTJmCEFBehPVk2DMtCNelUZa1jnWKSKyUOrN3d_B7kZAmr9ScbMXRXLDbGc7psn6Znv8xL0YhZa6u5npGgiAgU5NXrjV6-iMJtnrHSBJpf3gDJhraYTokvjmYDn7XzOhewg=w2400)
+![](https://lh3.googleusercontent.com/9HzA2vI940ZDDEXj5KgnmVRa6TvIwuWkmLJK6RGWd5EDtLUnhx_k2sHuFlMm26XAOJ3V6FVoQDEpU0r3Ab2yarbeWC8S-dUGhqA8eWdwqkqD6tEJyzqAgSVZaFdl-CmwlcsMUQCA-Q=w2400)
+
+[Here's a video I took of the hat's skeleton moving!](https://photos.google.com/share/AF1QipNSHiOPa8kuVZDUVvJgVQgUaLxZUpX-1neAOUOWOl-scryFsyGw0QY8fi8Mlnp_lQ/photo/AF1QipNDar8Nd4fiy7PqGx_iYiQj5MX51vqQOR1Z4lFH?key=VHBvUnBzdU1BMWg4NnFqT284ZHJkaFFrS0ZmN3ZB)
+
+[And here's a video of the hat moving with the leather on!](https://photos.google.com/share/AF1QipM8bv7BPrX7BAo_1LJaQPCtaP1R43EVMpEbfMsL3JuCYMTqaV8puldAQckmxrzeBg/photo/AF1QipNAdqioX7nqFhB5RcuaKSNsP2ie3_dJVwo4p1Zi?key=NzkwSWVOQWJfZDA0N0trNTVIdWpJamdMa0FwNXdn)
 
 > ### Mechanical Door:
 The mechanical door consists of four planks of wood attached to a chain and sprocket system, similar to how a garage door works, except the chain drives are on either side of the door instead of the middle. My teammate designed the track for the chain, so that the chain would stay in one place. 
@@ -37,7 +41,7 @@ My original design for the wand was very bulky, because it used the IR emitter t
 
 Instead of using the bulky IR emitter, I decided to use an IR led, which allowed for a thinner wand since all I needed to hide was the wiring. I also soldered an SPDT switch to the circuit (I would've used an SPST switch, but I didn't have one at the time) so that you could turn the LED on or off without having to mess with the wand.
 
-![](https://lh3.googleusercontent.com/UTveCgwIm7rwJqF2SW2cF6gUn3fn8AsPWbASTe-bF_WvX06VWeAXAkJ7fZMvZjQOW9qSh9jucJ_PYIdLTELgMOoZnA8eCZqEFFPD4H7XNQSSxjTqXcpj0SLgtiOH0JQ-oHDGdrDrUQ=w2400)
+[Here's a video of me testing the wand and the sensors!](https://photos.google.com/share/AF1QipNYUV9fb-Kh8wGfEHlh4gmXmtBn4ynAT8veRT3rY74zGR-TdIJ02zKmqzj2PwEEyQ/photo/AF1QipPrIakgK4_zkhhjcvCGUeFRlopVA5UqNMoxXRIo?key=RkFhdlVJdXhEQUtwa2t0Tm84azhYalpTLVg5U3Vn)
 
 > ### Bookcase:
 The bookcase was built using wood and staples. We measured each book (hardcover of course) and designed each slot to hold a specific book from the series, plus a little extra room so that people could actually take out the books. We also added holes in the back of each slot so that we could slide the sensors and wiring through.
@@ -50,7 +54,6 @@ In order to detect whether or not a book was pulled out of the bookcase, I used 
 The shell acted as a housing for the wiring and mechanics of the door. I call it the shell because it's basically just a box that the bookcase hides in. We added a hinged top so that the wiring could be accessed in case maintenance was required.
 
 # Circuit Diagram:
-The entire circuit for this project can be found [here](https://crcit.net/c/ca1c084406bb45ae80f02c56f3e39d7d).
 This is the circuit diagram for the entire project. I used an Arduino Nano for logic, a Servo Motor Controller to provide power to the motors, and a [Multiplexer Breakout](https://www.sparkfun.com/products/13906) to be able to connect and read all of the Force-Sensitive Resistors.
 
 ![](https://api.circuit-diagram.org/document/store/render/ca1c084406bb45ae80f02c56f3e39d7d.svg?r=2)
