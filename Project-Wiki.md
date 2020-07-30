@@ -1,6 +1,8 @@
 # Project Description:
 For our senior project, my team and I decided to build a Harry Potter-themed bookcase, made specifically to house the seven Harry Potter books in the series. The bookcase had a animatronic sorting hat on top of it that opened and closed its mouth whenever you took a book out of the case. It also had a mechanical door that could be opened with the wave of a wand to reveal the books.
 
+_**[Click here to see a video of the entire project!](https://photos.app.goo.gl/PZ7eMJvss7koSR496)**_
+
 ![](https://lh3.googleusercontent.com/yCzwlJMaQR_avSG8lABZh95ddi1Mw9clULs2GFz03SG_rTryemxqvdU3vwTjmXcz577SdDP3U2RQ3d4zsdLGaqGaVnSuXdmnW2Nsz7ddk5pk_x_37KlT0Uh5cbRntyK6iLLLvyBnbw=w800)
 
 ![](https://lh3.googleusercontent.com/5DY5brflYU6gyG96JluaosF6Jtw9FkjtX-6RRI3V5wFgmSSLljEy0loVbp99aTtRCJBtNWWNnE524FDByjMw71Yn-SM0WO3ufvW65YXYpvP8dnklAuU4a12CbCSfwzcZdfby-Y10VA=w800)
